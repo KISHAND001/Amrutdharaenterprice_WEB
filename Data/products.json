@@ -1,0 +1,460 @@
+[
+    {
+      "category": "RO Water Purifier",
+      "products": [
+        {
+          "id": 1,
+          "name": "Classic Pro",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Alkaline RO",
+          "description": "Zinc-alkaline RO purifier with magnesium and TDS-controller technology.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "6-stage filtration; Premium ABS cabinet; Food-grade housings; Certified filters; CE-certified electrical components; Antiscalant membrane protection (source states up to 2000 TDS).",
+          "icon": "bi-droplet-half",
+          "specificationNote": "Lexcru published model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/legend-plus.webp"
+        },
+        {
+          "id": 2,
+          "name": "Tapuro Copper+",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Alkaline RO",
+          "description": "Zinc-alkaline RO purifier with magnesium and TDS-controller technology.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "5-stage filtration; Food-grade housings; Certified filters; CE-certified electrical components; Antiscalant membrane protection.",
+          "icon": "bi-cup-straw",
+          "specificationNote": "Lexcru published model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/TAPURO-COPPER-copy.webp"
+        },
+        {
+          "id": 6,
+          "name": "Fusion Series 25 UTC RO",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Alkaline RO",
+          "description": "Zinc-alkaline RO purifier with magnesium and TDS-controller technology.",
+          "capacity": "25 LPH / 4-gallon tank",
+          "features": "5-stage filtration; Smart LED indicators; Food-grade housings; SS 304 faucet; Low/high pressure management.",
+          "icon": "bi-water",
+          "specificationNote": "Lexcru catalogue describes a 4-gallon tank; verify variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_Series_25UTCRO-copy-scaled.webp"
+        },
+        {
+          "id": 31,
+          "name": "Grace Regular",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Alkaline RO",
+          "description": "Zinc-alkaline RO purifier with magnesium and TDS-controller technology.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "5-stage filtration; Wound-filter technology; Zinc and alkaline filter; CE-certified electrical components; Premium White cabinet.",
+          "icon": "bi-droplet-half",
+          "specificationNote": "Lexcru catalogue lists 365 x 295 x 450 mm dimensions. Confirm current model and retail details.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Grace-series_Regular.webp"
+        },
+        {
+          "id": 32,
+          "name": "Grace Prime",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Zinc Alkaline RO",
+          "description": "Domestic RO purifier with LED indicators and flexible installation options.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "5-stage filtration; NSF-certified concealed membrane listed for up to 2000 TDS; LED indicators; Wall-mount or countertop installation; Premium tap.",
+          "icon": "bi-stars",
+          "specificationNote": "Lexcru catalogue model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Grace-series_Prime-copy.webp"
+        },
+        {
+          "id": 33,
+          "name": "Grace Premium",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Auto TDS RO",
+          "description": "Premium domestic RO purifier with automatic TDS controller.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "5-stage filtration; Wound-filter technology; Zinc alkaline filtration; NSF-certified membrane listed for up to 3000 TDS; Automatic TDS controller; LED indicators.",
+          "icon": "bi-droplet-half",
+          "specificationNote": "Lexcru catalogue model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Grace-series_Premium.webp"
+        },
+        {
+          "id": 34,
+          "name": "Seron-X",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic RO + UV + Alkaline",
+          "description": "Domestic purifier with RO, UV, alkaline filtration and TDS controller.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "6-stage filtration; Food-grade ABS cabinet; Dual safety sediment filter; Coconut carbon filter; Antiscalant membrane protection; UV technology; Manual TDS controller.",
+          "icon": "bi-shield-check",
+          "specificationNote": "Lexcru catalogue lists up to 2000 TDS membrane use; confirm current model.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Group-of-5-Objects.webp"
+        },
+        {
+          "id": 35,
+          "name": "Seron+ Premium",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Silver Nano Alkaline RO",
+          "description": "Premium domestic purifier with silver-nano and alkaline filtration.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "6-stage filtration; Food-grade ABS cabinet; Dual safety sediment filter; Coconut carbon filter; Antiscalant membrane protection listed up to 3000 TDS; Silver Nano technology; Manual TDS controller.",
+          "icon": "bi-stars",
+          "specificationNote": "Lexcru catalogue model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Group-of-2-Objects-3-1.webp"
+        },
+        {
+          "id": 36,
+          "name": "Legend Premium",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic Silver Nano RO",
+          "description": "Premium domestic RO purifier with silver-nano, self-flushing and TDS controller technology.",
+          "capacity": "18 LPH / 10 L storage",
+          "features": "6-stage filtration; Premium tap; LED indicator; Silver Nano technology; Self-flushing and TDS controller.",
+          "icon": "bi-stars",
+          "specificationNote": "Lexcru catalogue model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Legend-1.webp"
+        },
+        {
+          "id": 37,
+          "name": "Ivory 5 Stage RO",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic RO",
+          "description": "Compact domestic RO purifier in the Ivory series.",
+          "capacity": "18 LPH / 8 L storage",
+          "features": "5-stage filtration; Food-grade ABS cabinet; Dual safety sediment filter; Coconut carbon filter; Antiscalant membrane protection listed up to 2000 TDS.",
+          "icon": "bi-droplet",
+          "specificationNote": "Lexcru catalogue lists 345 x 292 x 415 mm dimensions; verify variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/pro-6.png"
+        },
+        {
+          "id": 38,
+          "name": "LP One UV + UF Purifier",
+          "category": "RO Water Purifier",
+          "subCategory": "UV UF Non-RO Purifier",
+          "description": "Non-RO UV and UF water purifier for suitable feed-water conditions.",
+          "capacity": "5-stage filtration",
+          "features": "Sediment + pre-carbon + UF + post-carbon + UV; Premium flexi faucet; Certified filters; Food-grade cabinet; Touch dispensing.",
+          "icon": "bi-water",
+          "specificationNote": "This is a UV/UF purifier, not an RO purifier. Source catalogue lists 300 x 180 x 385 mm.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion-series_Non-electric-copy-1.webp"
+        },
+        {
+          "id": 41,
+          "name": "Fusion+ 15 LPH 5 Stage RO",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic RO",
+          "description": "Five-stage domestic RO purifier in the Fusion+ series.",
+          "capacity": "18 LPH listed",
+          "features": "5-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components; Coconut carbon filter; Antiscalant membrane technology.",
+          "icon": "bi-droplet-half",
+          "specificationNote": "Lexcru catalogue lists 18 LPH output; marketed as 15 LPH series. Verify current product.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_5stage_15LPH.webp"
+        },
+        {
+          "id": 42,
+          "name": "Fusion+ 15 LPH 6 Stage RO",
+          "category": "RO Water Purifier",
+          "subCategory": "Domestic RO",
+          "description": "Six-stage domestic RO purifier in the Fusion+ series.",
+          "capacity": "18 LPH listed",
+          "features": "6-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components; Coconut carbon filter; Manual TDS controller.",
+          "icon": "bi-droplet-half",
+          "specificationNote": "Lexcru catalogue lists 18 LPH output; marketed as 15 LPH series. Verify current product.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_5stage_15LPH.webp"
+        }
+      ]
+    },
+    {
+      "category": "RO Plant",
+      "products": [
+        {
+          "id": 4,
+          "name": "Fusion Series 25 LPH",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Compact RO purifier for small offices, clinics and shops.",
+          "capacity": "25 LPH",
+          "features": "5-stage filtration; Pressure gauge; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-water",
+          "specificationNote": "Lexcru catalogue model range; verify exact variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_series_25LPH-copy.webp"
+        },
+        {
+          "id": 5,
+          "name": "Fusion Series 25 LPH with Tank",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Commercial RO configuration with storage tank for demand peaks.",
+          "capacity": "25 LPH with tank",
+          "features": "5-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-water",
+          "specificationNote": "Confirm tank capacity and dimensions with supplier.",
+          "imageUrl": "/Images/RO-Plant/Commercial/25LPH-WITH-TANK_2.761.webp"
+        },
+        {
+          "id": 7,
+          "name": "Fusion Series 50 LPH",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Higher-output RO purifier for commercial drinking-water applications.",
+          "capacity": "50 LPH",
+          "features": "5-stage filtration; Pressure gauge; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-water",
+          "specificationNote": "Lexcru catalogue model range; verify current specifications.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Lexpure_COM_50LPH.webp"
+        },
+        {
+          "id": 8,
+          "name": "Fusion Series 75 LPH",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Commercial RO purifier with pressure gauge for higher daily demand.",
+          "capacity": "75 LPH",
+          "features": "4-stage filtration; Pressure gauge; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components; Antiscalant membrane protection (source states up to 3000 TDS).",
+          "icon": "bi-water",
+          "specificationNote": "Lexcru published model details; confirm current variant.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_Series_75LPH.webp"
+        },
+        {
+          "id": 9,
+          "name": "Commercial RO 25 MS",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Commercial RO system for offices, hospitality and institutions.",
+          "capacity": "25–30 LPH",
+          "features": "5-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-building",
+          "specificationNote": "Confirm current configuration and capacity.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Lexpure_Com_25Lph.webp"
+        },
+        {
+          "id": 10,
+          "name": "Commercial RO 50 MS Sapphire Blue",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Coated mild-steel commercial RO system for business water purification.",
+          "capacity": "50–60 LPH listed",
+          "features": "80 GPD membrane (4 pcs); 150 GPD booster pump (2 pcs); 1.0 kg/cm² minimum inlet pressure; 150–300 V AC; Source lists input TDS up to 2500–3000 ppm.",
+          "icon": "bi-building",
+          "specificationNote": "Source product listing has a capacity mismatch; verify manufacturer datasheet.",
+          "imageUrl": "/Images/RO-Plant/Commercial/50LPH-COMMERCIAL.webp"
+        },
+        {
+          "id": 11,
+          "name": "Commercial RO 100 MS Sapphire Blue",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Mild-steel coated commercial RO system in Sapphire Blue range.",
+          "capacity": "Title says 100 MS; page lists 25–30 LPH",
+          "features": "80 GPD membranes (2 pcs); 150 GPD booster pump (1 pc); 1.0 kg/cm² minimum inlet pressure; 150–300 V AC.",
+          "icon": "bi-building",
+          "specificationNote": "Source page title and capacity are inconsistent. Confirm before publishing.",
+          "imageUrl": "/Images/RO-Plant/Commercial/100LPH-COMMERCIAL.webp"
+        },
+        {
+          "id": 12,
+          "name": "RO Plant 120 LPH",
+          "category": "RO Plant",
+          "subCategory": "Industries",
+          "description": "120 LPH industrial RO plant with pre-treatment and configurable filtration for institutional and process-water applications.",
+          "capacity": "120 LPH",
+          "features": "120 LPH purification capacity; 250 LPH feed flow; 8–10 operating hours; up to 50% recovery; 97–99% nominal salt rejection; 240 V input; 2 kW power; sediment and activated-carbon pre-filters; automatic inlet shut-off; conductivity monitor; pressure gauges and flow meters; low- and high-pressure switches.",
+          "icon": "bi-gear-wide-connected",
+          "specificationNote": "Supplier-published parameters. Available in FRP, MS and SS modules; final design depends on raw-water analysis.",
+          "imageUrl": "/Images/RO-Plant/Industries/ro-plant-120-lph.webp"
+        },
+        {
+          "id": 13,
+          "name": "RO Plant 250 LPH",
+          "category": "RO Plant",
+          "subCategory": "Industries",
+          "description": "250 LPH industrial RO plant with configurable pre-treatment and filtration for commercial and process-water requirements.",
+          "capacity": "250 LPH",
+          "features": "250 LPH purification capacity; 500 LPH feed flow; 8–10 operating hours; up to 50% recovery; 97–99% nominal salt rejection; 240 V input; 2 kW power; sediment and activated-carbon pre-filters; automatic inlet shut-off; conductivity monitor; pressure gauges and flow meters; low inlet-pressure switch.",
+          "icon": "bi-gear-wide-connected",
+          "specificationNote": "Supplier-published parameters. Available in FRP, MS and SS modules; final design depends on raw-water analysis.",
+          "imageUrl": "/Images/RO-Plant/Industries/ro-plant-250-lph.webp"
+        },
+        {
+          "id": 14,
+          "name": "RO Plant 500 LPH",
+          "category": "RO Plant",
+          "subCategory": "Industries",
+          "description": "500 LPH industrial RO plant model for larger commercial and industrial applications, with configurable pre-treatment stages.",
+          "capacity": "500 LPH model / 250 LPH purification listed",
+          "features": "500 LPH feed flow; 250 LPH purification capacity as listed; 8–10 operating hours; up to 50% recovery; 97–99% nominal salt rejection; 240 V input; 2 kW power; sediment and activated-carbon pre-filters; automatic inlet shut-off; conductivity monitor; pressure gauges and flow meters; low inlet-pressure switch.",
+          "icon": "bi-gear-wide-connected",
+          "specificationNote": "The supplier lists a 500 LPH model but 250 LPH purification capacity. Confirm the required output and final configuration with the supplier. Available in FRP, MS and SS modules.",
+          "imageUrl": "/Images/RO-Plant/Industries/ro-plant-500-lph.webp"
+        },
+        {
+          "id": 15,
+          "name": "RO Plant 1000 LPH",
+          "category": "RO Plant",
+          "subCategory": "Industries",
+          "description": "1000 LPH industrial RO plant for high-volume institutional and process-water applications.",
+          "capacity": "1000 LPH",
+          "features": "1000 LPH purification capacity; 2000 LPH feed flow; 8–10 operating hours; up to 50% recovery; 97–99% nominal salt rejection; 240 V input; 2 kW power; sediment and activated-carbon pre-filters; automatic inlet shut-off; conductivity monitor; pressure gauges and flow meters; low inlet-pressure switch.",
+          "icon": "bi-gear-wide-connected",
+          "specificationNote": "Supplier-published parameters. Available in FRP, MS and SS modules; final design depends on raw-water analysis.",
+          "imageUrl": "/Images/RO-Plant/Industries/ro-plant-1000-lph.webp"
+        },
+        {
+          "id": 43,
+          "name": "Fusion+ 25 LPH RO with Pressure Gauge",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Commercial RO purifier with pressure gauge for business use.",
+          "capacity": "25 LPH",
+          "features": "5-stage filtration; Pressure gauge; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components; Acrylic branding panel.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 360 x 228 x 482 mm. Verify current product.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_series_25LPH-copy.webp"
+        },
+        {
+          "id": 44,
+          "name": "Fusion+ 25 LPH RO with Tank",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Commercial RO purifier with storage tank for higher availability.",
+          "capacity": "25 LPH with tank",
+          "features": "5-stage filtration; Antiscalant membrane technology listed up to 3000 TDS; Premium cover.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 360 x 440 x 607 mm. Confirm tank size and model.",
+          "imageUrl": "/Images/RO-Plant/Commercial/25LPH-WITH-TANK_2.761.webp"
+        },
+        {
+          "id": 45,
+          "name": "Fusion+ 50 LPH RO",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Commercial RO purifier with pressure gauge for higher output requirements.",
+          "capacity": "50 LPH",
+          "features": "5-stage filtration; Pressure gauge; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components; Antiscalant membrane technology listed up to 3000 TDS.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 360 x 312 x 775 mm. Verify current model.",
+          "imageUrl": "/Images/RO-Plant/Commercial/pro-7.png"
+        },
+        {
+          "id": 46,
+          "name": "Fusion+ 75 LPH RO",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Higher-capacity commercial RO purifier with pressure gauge.",
+          "capacity": "75 LPH",
+          "features": "4-stage filtration; Pressure gauge; Premium stand; Certified filters; De-chlorinator filter listed for 35000 L; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 565 x 205 x 685 mm. Verify current model.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Fusion_Series_75LPH.webp"
+        },
+        {
+          "id": 47,
+          "name": "Commercial RO Plant 25–30 LPH",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Five-stage commercial RO plant for smaller institutional and business installations.",
+          "capacity": "25–30 LPH",
+          "features": "5-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 355 x 300 x 540 mm. Confirm current configuration.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Aqua-Soft-Sakshi-7-300x300.webp"
+        },
+        {
+          "id": 48,
+          "name": "Commercial RO Plant 50–55 LPH",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Five-stage commercial RO plant for offices, restaurants and institutions.",
+          "capacity": "50–55 LPH",
+          "features": "5-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 355 x 300 x 795 mm. Confirm current configuration.",
+          "imageUrl": "/Images/RO-Plant/Commercial/Lexpure_COM_50LPH.webp"
+        },
+        {
+          "id": 49,
+          "name": "Commercial RO Plant 100–110 LPH",
+          "category": "RO Plant",
+          "subCategory": "Commercial",
+          "description": "Higher-output commercial RO plant for larger establishments.",
+          "capacity": "100–110 LPH",
+          "features": "5-stage filtration; Premium stand; Certified filters; Food-grade housings; CE-certified electrical components; 1/2 inch PVC input piping listed.",
+          "icon": "bi-building",
+          "specificationNote": "Lexcru catalogue lists 462 x 365 x 832 mm. Confirm current configuration.",
+          "imageUrl": "/Images/RO-Plant/Commercial/100_LPH_SKID.pngpdf__8_-removebg-preview.png"
+        }
+      ]
+    },
+    {
+      "category": "Geyser",
+      "products": [
+        {
+          "id": 25,
+          "name": "Electric Instant Geyser",
+          "category": "Geyser",
+          "subCategory": "Electric",
+          "description": "Instant electric water heater for kitchens and bathrooms.",
+          "capacity": "Model dependent",
+          "features": "Typical options may include thermal cut-out, thermostat and pressure safety valve.",
+          "icon": "bi-thermometer-sun",
+          "specificationNote": "Generic category entry. Exact capacity, wattage, rating and warranty depend on your model."
+        },
+        {
+          "id": 26,
+          "name": "Electric Storage Geyser",
+          "category": "Geyser",
+          "subCategory": "Electric",
+          "description": "Storage water heater for household hot-water requirements.",
+          "capacity": "10 / 15 / 25 L options (model dependent)",
+          "features": "Typical options may include adjustable thermostat, thermal cut-out, safety valve and insulated tank.",
+          "icon": "bi-thermometer-sun",
+          "specificationNote": "Generic category entry. Confirm actual brand and specifications."
+        },
+        {
+          "id": 27,
+          "name": "Gas Geyser",
+          "category": "Geyser",
+          "subCategory": "Gas",
+          "description": "Gas-fired water heater for compatible domestic installations.",
+          "capacity": "Flow rate by selected model",
+          "features": "Ignition, flame-failure protection, water-pressure and ventilation requirements vary by model.",
+          "icon": "bi-fire",
+          "specificationNote": "Generic category entry. Installation must follow manufacturer and local safety requirements."
+        },
+        {
+          "id": 28,
+          "name": "Commercial Electric Geyser",
+          "category": "Geyser",
+          "subCategory": "Electric",
+          "description": "Higher-duty electric water heating for shops and commercial premises.",
+          "capacity": "Capacity by project",
+          "features": "Tank material, heating element, wattage and safety controls vary by manufacturer.",
+          "icon": "bi-building",
+          "specificationNote": "Generic category entry. Confirm actual model and sizing."
+        }
+      ]
+    },
+    {
+      "category": "Atta Chakki",
+      "products": [
+        {
+          "id": 29,
+          "name": "Commercial Atta Chakki",
+          "category": "Atta Chakki",
+          "subCategory": "Commercial",
+          "description": "Flour mill for shops and small commercial grinding operations.",
+          "capacity": "Capacity by selected motor and model",
+          "features": "Motor power, grinding capacity, stone/disc type and duty cycle vary by model.",
+          "icon": "bi-gear",
+          "specificationNote": "Generic category entry. Replace with your actual make/model datasheet."
+        },
+        {
+          "id": 30,
+          "name": "Industrial Atta Chakki",
+          "category": "Atta Chakki",
+          "subCategory": "Industries",
+          "description": "Industrial flour mill for continuous or high-volume grain processing.",
+          "capacity": "Capacity by project",
+          "features": "Motor rating, output capacity, feed mechanism, safety guards and electrical supply depend on selected machine.",
+          "icon": "bi-gear-wide",
+          "specificationNote": "Generic category entry. Replace with your actual make/model datasheet."
+        }
+      ]
+    }
+]
